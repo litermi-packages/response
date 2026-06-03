@@ -10,9 +10,9 @@ The `Response` is a package to response api-rest .
 
 ## Installation
 
-Require the `litermi/response` package in your `composer.json` and update your dependencies:
+Require the `litermi-packages/response` package in your `composer.json` and update your dependencies:
 ```sh
-composer require litermi/response
+composer require litermi-packages/response
 ```
 
 
